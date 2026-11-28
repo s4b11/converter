@@ -483,7 +483,6 @@ function Converter({ onLogout }: { onLogout: () => void }) {
               <BrandMark size={30} />
               <h1 className="page-title">Converter</h1>
             </span>
-            <p className="page-desc">Convert images, documents, audio and data files.</p>
           </div>
           <div className="head-actions">
             <ThemeToggle />
