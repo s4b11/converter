@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+storage/
+*.log
+server.pid
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
